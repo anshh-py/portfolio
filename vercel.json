@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/resume.pdf",
+      "headers": [
+        { "key": "Content-Type", "value": "application/pdf" },
+        { "key": "Content-Disposition", "value": "inline; filename=\"Ansh Anand.pdf\"" }
+      ]
+    }
+  ]
+}
