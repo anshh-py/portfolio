@@ -74,9 +74,8 @@ export default function Hero() {
               <ArrowDown className="h-4 w-4" />
             </a>
             <a
-              href={site.github}
-              target="_blank"
-              rel="noreferrer"
+              href="/resume.pdf"
+              download="Ansh_Anand.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-ink/20 px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent"
             >
               Download Resume

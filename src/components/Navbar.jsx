@@ -69,13 +69,15 @@ export default function Navbar({ gameMode = false, onToggleGameMode }) {
             Game Mode: {gameMode ? "ON" : "OFF"}
           </button>
 
-          <span
-            aria-disabled="true"
-            title="Resume coming soon"
-            className="hidden cursor-not-allowed items-center gap-1.5 rounded-full bg-accentsoft px-5 py-2.5 text-sm font-medium text-muted lg:inline-flex"
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden items-center gap-1.5 rounded-full bg-accentsoft px-5 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-accent lg:inline-flex"
           >
-            Resume coming soon
-          </span>
+            Resume
+            <ArrowUpRight className="h-4 w-4" />
+          </a>
 
           <button
             type="button"
@@ -110,13 +112,16 @@ export default function Navbar({ gameMode = false, onToggleGameMode }) {
               </li>
             ))}
           </ul>
-          <span
-            aria-disabled="true"
-            title="Resume coming soon"
-            className="mt-4 flex cursor-not-allowed items-center justify-center gap-1.5 rounded-full bg-accentsoft px-5 py-3 text-sm font-medium text-muted"
+          <a
+            href="/resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+            className="mt-4 flex items-center justify-center gap-1.5 rounded-full bg-accentsoft px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-accent"
           >
-            Resume coming soon
-          </span>
+            Resume
+            <ArrowUpRight className="h-4 w-4" />
+          </a>
         </div>
       </div>
     </header>
