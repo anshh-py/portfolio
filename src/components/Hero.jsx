@@ -75,7 +75,7 @@ export default function Hero() {
             </a>
             <a
               href="/resume.pdf"
-              download="Ansh_Anand.pdf"
+              download="Ansh Anand.pdf"
               className="inline-flex items-center gap-2 rounded-full border border-ink/20 px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent"
             >
               Download Resume
